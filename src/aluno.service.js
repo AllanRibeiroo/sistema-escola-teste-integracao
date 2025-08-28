@@ -15,7 +15,7 @@ function criarAluno(nome, email, cpf, dataNascimento, telefone) {
   if (!emailRegex.test(email)) {
     return "Erro: Email deve ter um formato válido!";
   }
-
+  
   // Validação: CPF é obrigatório
   if (!cpf || cpf.trim() === '') {
     return "Erro: CPF é obrigatório!";
